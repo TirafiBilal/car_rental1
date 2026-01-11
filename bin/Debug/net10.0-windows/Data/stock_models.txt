@@ -1,0 +1,6 @@
+dacia;logan;Economique;4
+peugeot;208;Economique;3
+volkswagon;jetta;Classique;6
+hyundai;tucson;Classique;5
+peugeot;308;Classique;3
+merccedes;aclass;Premium;1
